@@ -1,0 +1,2 @@
+# nazwa-auliashop
+shop
