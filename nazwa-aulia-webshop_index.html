@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nazwa Aulia Studio — Koleksi Celana & Rok</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            cream: '#FAF7F2',
+            sand: '#F1ECE4',
+            espresso: '#1E1B18',
+            taupe: '#6E665F',
+            terracotta: '#B55D47',
+            sage: '#4F6355',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-up { animation: fadeUp 0.35s ease-out both; }
+  </style>
+</head>
+<body class="bg-cream text-espresso font-sans antialiased selection:bg-terracotta/20 selection:text-espresso">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-espresso text-cream text-xs sm:text-sm py-2.5 px-4 text-center tracking-wide">
+    <span>Koleksi Celana &amp; Rok Terbaru by <strong>Nazwa Aulia</strong> • Gratis Ongkir mulai Rp350.000 • Order WA: <strong>0822-4958-3860</strong></span>
+  </div>
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur border-b border-espresso/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
+      <!-- Brand -->
+      <a href="#" class="flex flex-col leading-none group">
+        <span class="font-serif text-2xl sm:text-3xl font-bold tracking-tight text-espresso group-hover:text-terracotta transition">
+          Nazwa Aulia
+        </span>
+        <span class="text-[10px] uppercase tracking-[0.25em] text-taupe font-semibold mt-0.5">
+          Pants &amp; Skirts Studio
+        </span>
+      </a>
+
+      <!-- Nav Links -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-taupe">
+        <a href="#katalog" onclick="setCategory('all')" class="hover:text-espresso transition">Semua Produk</a>
+        <a href="#katalog" onclick="setCategory('Celana')" class="hover:text-espresso transition">Celana</a>
+        <a href="#katalog" onclick="setCategory('Rok')" class="hover:text-espresso transition">Rok</a>
+        <a href="#keunggulan" class="hover:text-espresso transition">Keunggulan</a>
+        <a href="#tentang-owner" class="hover:text-espresso transition">Pemilik</a>
+      </nav>
+
+      <!-- Actions -->
+      <div class="flex items-center gap-2.5 sm:gap-3">
+        <a id="nav-wa-link" href="#" target="_blank" rel="noopener noreferrer"
+           class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-full border border-espresso/20 text-xs font-semibold text-espresso hover:border-espresso hover:bg-sand transition">
+          <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+          0822-4958-3860
+        </a>
+
+        <button onclick="openCart()" aria-label="Buka Keranjang"
+          class="relative inline-flex items-center gap-2 px-4 py-2 rounded-full bg-espresso text-cream text-xs sm:text-sm font-semibold hover:bg-terracotta transition cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+          </svg>
+          <span>Keranjang</span>
+          <span id="cart-count" class="ml-0.5 px-1.5 py-0.5 text-[11px] font-bold rounded-full bg-cream text-espresso">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden border-b border-espresso/10 bg-sand/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20 grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cream border border-espresso/10 text-xs font-medium text-taupe">
+          <span class="w-2 h-2 rounded-full bg-terracotta"></span>
+          24 Pilihan Celana &amp; Rok Kurasi • Siap Kirim
+        </div>
+
+        <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold leading-[1.08] text-espresso">
+          Potongan Rapi, Nyaman Dipakai Seharian — Khusus <span class="italic text-terracotta">Celana &amp; Rok</span>
+        </h1>
+
+        <p class="text-taupe text-base sm:text-lg max-w-2xl leading-relaxed">
+          Selamat datang di toko resmi milik <strong class="text-espresso font-semibold">Nazwa Aulia</strong>. Kami menghadirkan beragam pilihan celana high-waist, kulot, linen, cargo, hingga rok plisket, satin, denim, dan A-line dengan material pilihan. Pesanan otomatis terhubung ke WhatsApp <strong class="text-espresso">0822-4958-3860</strong>.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3.5 pt-1">
+          <a href="#katalog" onclick="setCategory('all')"
+            class="px-6 py-3.5 rounded-full bg-espresso text-cream text-sm font-semibold hover:bg-terracotta transition shadow-sm">
+            Lihat Semua Koleksi (24)
+          </a>
+          <a href="#katalog" onclick="setCategory('Celana')"
+            class="px-5 py-3.5 rounded-full bg-cream border border-espresso/20 text-espresso text-sm font-semibold hover:border-espresso transition">
+            Koleksi Celana (12)
+          </a>
+          <a href="#katalog" onclick="setCategory('Rok')"
+            class="px-5 py-3.5 rounded-full bg-cream border border-espresso/20 text-espresso text-sm font-semibold hover:border-espresso transition">
+            Koleksi Rok (12)
+          </a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-4 pt-4 border-t border-espresso/10 max-w-lg">
+          <div>
+            <p class="font-serif text-2xl sm:text-3xl font-bold text-espresso">24 SKU</p>
+            <p class="text-xs text-taupe">Model Celana &amp; Rok</p>
+          </div>
+          <div>
+            <p class="font-serif text-2xl sm:text-3xl font-bold text-espresso">S – XL</p>
+            <p class="text-xs text-taupe">Pilihan Ukuran Pas</p>
+          </div>
+          <div>
+            <p class="font-serif text-2xl sm:text-3xl font-bold text-espresso">Fast WA</p>
+            <p class="text-xs text-taupe">0822-4958-3860</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Collage -->
+      <div class="lg:col-span-5 grid grid-cols-2 gap-4">
+        <div class="space-y-4">
+          <div class="rounded-2xl overflow-hidden bg-cream border border-espresso/10 shadow-sm aspect-[3/4]">
+            <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=800&q=80"
+                 alt="Koleksi Celana Tailored" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+          </div>
+          <div class="p-4 rounded-2xl bg-cream border border-espresso/10">
+            <p class="text-xs uppercase tracking-wider text-taupe font-semibold">Pemilik Toko</p>
+            <p class="font-serif text-xl font-bold text-espresso mt-0.5">Nazwa Aulia</p>
+            <p class="text-xs text-taupe mt-1">WA: 0822-4958-3860</p>
+          </div>
+        </div>
+        <div class="space-y-4 pt-6">
+          <div class="p-4 rounded-2xl bg-espresso text-cream">
+            <p class="text-xs uppercase tracking-wider text-cream/70 font-semibold">Best Seller</p>
+            <p class="font-serif text-xl font-bold mt-0.5">Satin Silk Skirt &amp; Linen Culotte</p>
+            <p class="text-xs text-cream/80 mt-1">Jatuh cantik &amp; adem dipakai seharian.</p>
+          </div>
+          <div class="rounded-2xl overflow-hidden bg-cream border border-espresso/10 shadow-sm aspect-[3/4]">
+            <img src="https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=800&q=80"
+                 alt="Koleksi Rok Modis" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Catalog Section -->
+  <section id="katalog" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+    <!-- Section Header -->
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+      <div>
+        <span class="text-xs uppercase tracking-[0.2em] text-terracotta font-semibold">Katalog Lengkap</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-espresso mt-1">
+          Pilihan Celana &amp; Rok Terbaik
+        </h2>
+        <p class="text-sm text-taupe mt-1">
+          Klik warna atau ukuran langsung di kartu produk, lalu masukkan ke keranjang atau pesan instan via WhatsApp.
+        </p>
+      </div>
+
+      <!-- Search & Sort -->
+      <div class="flex flex-col sm:flex-row gap-3">
+        <div class="relative">
+          <input id="search-input" type="text" oninput="renderProducts()"
+            placeholder="Cari model, bahan, atau warna..."
+            class="w-full sm:w-64 pl-10 pr-4 py-2.5 rounded-full bg-white border border-espresso/15 text-sm text-espresso placeholder:text-taupe/70 focus:outline-none focus:border-espresso">
+          <svg class="w-4 h-4 text-taupe absolute left-3.5 top-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z"/>
+          </svg>
+        </div>
+
+        <select id="sort-select" onchange="renderProducts()"
+          class="px-4 py-2.5 rounded-full bg-white border border-espresso/15 text-sm text-espresso focus:outline-none focus:border-espresso cursor-pointer">
+          <option value="featured">Urutkan: Rekomendasi</option>
+          <option value="price-asc">Harga: Terendah ke Tertinggi</option>
+          <option value="price-desc">Harga: Tertinggi ke Terendah</option>
+          <option value="name-asc">Nama: A – Z</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Category & Style Filter Bar -->
+    <div class="flex flex-wrap items-center justify-between gap-4 pb-6 mb-8 border-b border-espresso/10">
+      <div class="flex flex-wrap items-center gap-2">
+        <button onclick="setCategory('all')" data-cat="all"
+          class="cat-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-espresso text-cream transition cursor-pointer">
+          Semua (<span id="count-all">24</span>)
+        </button>
+        <button onclick="setCategory('Celana')" data-cat="Celana"
+          class="cat-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white border border-espresso/15 text-espresso hover:border-espresso transition cursor-pointer">
+          Celana (<span id="count-Celana">12</span>)
+        </button>
+        <button onclick="setCategory('Rok')" data-cat="Rok"
+          class="cat-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white border border-espresso/15 text-espresso hover:border-espresso transition cursor-pointer">
+          Rok (<span id="count-Rok">12</span>)
+        </button>
+      </div>
+
+      <!-- Style Pills -->
+      <div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1">
+        <button onclick="setStyle('all')" data-style="all"
+          class="style-btn px-3.5 py-1.5 rounded-full text-xs font-medium bg-sand text-espresso border border-espresso/20 transition cursor-pointer whitespace-nowrap">
+          Semua Gaya
+        </button>
+        <button onclick="setStyle('Formal & Kerja')" data-style="Formal & Kerja"
+          class="style-btn px-3.5 py-1.5 rounded-full text-xs font-medium bg-white text-taupe border border-espresso/10 hover:text-espresso transition cursor-pointer whitespace-nowrap">
+          Formal &amp; Kerja
+        </button>
+        <button onclick="setStyle('Kasual & Santai')" data-style="Kasual & Santai"
+          class="style-btn px-3.5 py-1.5 rounded-full text-xs font-medium bg-white text-taupe border border-espresso/10 hover:text-espresso transition cursor-pointer whitespace-nowrap">
+          Kasual &amp; Santai
+        </button>
+        <button onclick="setStyle('Feminim & Pesta')" data-style="Feminim & Pesta"
+          class="style-btn px-3.5 py-1.5 rounded-full text-xs font-medium bg-white text-taupe border border-espresso/10 hover:text-espresso transition cursor-pointer whitespace-nowrap">
+          Feminim &amp; Pesta
+        </button>
+      </div>
+    </div>
+
+    <!-- Result Info -->
+    <div class="flex items-center justify-between text-xs text-taupe mb-5">
+      <span id="result-summary">Menampilkan 24 produk</span>
+      <button onclick="resetFilters()" class="underline hover:text-espresso cursor-pointer">Reset Filter</button>
+    </div>
+
+    <!-- Product Grid -->
+    <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"></div>
+
+    <!-- Empty State -->
+    <div id="empty-state" class="hidden text-center py-16 px-4 rounded-3xl bg-white border border-espresso/10 mt-6">
+      <p class="font-serif text-2xl font-bold text-espresso">Produk tidak ditemukan</p>
+      <p class="text-sm text-taupe mt-1">Coba kata kunci lain atau reset filter kategori &amp; gaya.</p>
+      <button onclick="resetFilters()" class="mt-4 px-5 py-2.5 rounded-full bg-espresso text-cream text-xs font-semibold hover:bg-terracotta transition cursor-pointer">
+        Tampilkan Semua Produk
+      </button>
+    </div>
+  </section>
+
+  <!-- Keunggulan Section -->
+  <section id="keunggulan" class="bg-sand/70 border-y border-espresso/10 py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs uppercase tracking-[0.2em] text-terracotta font-semibold">Mengapa Belanja di Sini</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-espresso mt-1">Kualitas Jahitan &amp; Kenyamanan Prioritas Kami</h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="p-6 rounded-2xl bg-cream border border-espresso/10">
+          <p class="font-serif text-xl font-bold text-espresso">Material Terkurasi</p>
+          <p class="text-sm text-taupe mt-2">Mulai dari semi-wool, linen premium, satin silk, denim non-stretch, hingga pleated jersey yang adem.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-cream border border-espresso/10">
+          <p class="font-serif text-xl font-bold text-espresso">Cutting Ramah Tubuh</p>
+          <p class="text-sm text-taupe mt-2">Dirancang dengan potongan pinggang dan jatuh kain yang proporsional untuk berbagai bentuk tubuh.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-cream border border-espresso/10">
+          <p class="font-serif text-xl font-bold text-espresso">Pesan Praktis via WA</p>
+          <p class="text-sm text-taupe mt-2">Rekap produk, warna, ukuran, dan total harga otomatis tersusun ke WhatsApp 0822-4958-3860.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-cream border border-espresso/10">
+          <p class="font-serif text-xl font-bold text-espresso">Gratis Ongkir Tertentu</p>
+          <p class="text-sm text-taupe mt-2">Nikmati promo gratis ongkir untuk pembelanjaan mulai Rp350.000 sesuai ketentuan pengiriman.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Owner / Tentang Pemilik Section -->
+  <section id="tentang-owner" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+    <div class="rounded-3xl bg-espresso text-cream p-8 sm:p-12 grid lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-8 space-y-4">
+        <span class="text-xs uppercase tracking-[0.2em] text-amber-200/90 font-semibold">Profil Pemilik Toko</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold">Nazwa Aulia</h2>
+        <p class="text-cream/80 text-sm sm:text-base leading-relaxed max-w-2xl">
+          Toko ini dikelola langsung oleh <strong class="text-white">Nazwa Aulia</strong> dengan fokus pada koleksi celana dan rok harian, ngantor, kuliah, hingga acara spesial. Butuh konsultasi ukuran atau cek stok warna? Hubungi langsung nomor WhatsApp resmi di <strong class="text-white">0822-4958-3860</strong>.
+        </p>
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a id="owner-wa-btn" href="#" target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-terracotta text-white text-xs sm:text-sm font-semibold hover:bg-amber-600 transition">
+            Chat WhatsApp Nazwa Aulia (0822-4958-3860)
+          </a>
+        </div>
+      </div>
+      <div class="lg:col-span-4 bg-white/10 rounded-2xl p-6 border border-white/15 space-y-2.5 text-sm">
+        <p class="text-xs uppercase tracking-wider text-cream/70 font-semibold">Informasi Kontak Resmi</p>
+        <p><span class="text-cream/70">Pemilik:</span> <strong class="text-white">Nazwa Aulia</strong></p>
+        <p><span class="text-cream/70">WhatsApp:</span> <strong class="text-white">0822-4958-3860</strong></p>
+        <p><span class="text-cream/70">Fokus Produk:</span> <strong class="text-white">Celana &amp; Rok</strong></p>
+        <p><span class="text-cream/70">Jam Layanan:</span> <strong class="text-white">Setiap Hari, 09.00 – 21.00 WIB</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-espresso/10 bg-sand/50 py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-taupe">
+      <p>© <span id="year"></span> <strong class="text-espresso">Nazwa Aulia</strong> • Koleksi Celana &amp; Rok. All rights reserved.</p>
+      <p>WhatsApp Order: <strong class="text-espresso">0822-4958-3860</strong></p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a id="floating-wa-btn" href="#" target="_blank" rel="noopener noreferrer"
+    aria-label="Chat WhatsApp Nazwa Aulia"
+    class="fixed bottom-5 right-5 z-30 inline-flex items-center gap-2.5 px-4 py-3 rounded-full bg-emerald-600 text-white text-xs sm:text-sm font-semibold shadow-lg hover:bg-emerald-700 transition">
+    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M20.52 3.48A11.82 11.82 0 0012.04 0C5.46 0 .1 5.36.1 11.94c0 2.1.55 4.15 1.6 5.96L0 24l6.28-1.65a11.9 11.9 0 005.76 1.47h.01c6.58 0 11.94-5.36 11.94-11.94 0-3.19-1.24-6.19-3.47-8.4zM12.05 21.8h-.01a9.88 9.88 0 01-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.85 9.85 0 01-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 012.9 7c0 5.45-4.44 9.89-9.89 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.49s1.07 2.89 1.22 3.09c.15.2 2.11 3.22 5.11 4.52.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+    </svg>
+    <span class="hidden sm:inline">WA: 0822-4958-3860</span>
+  </a>
+
+  <!-- Quick View Modal -->
+  <div id="quickview-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-espresso/60 backdrop-blur-xs p-4">
+    <div class="bg-cream rounded-3xl max-w-2xl w-full overflow-hidden border border-espresso/15 shadow-2xl grid md:grid-cols-2 animate-fade-up">
+      <div class="aspect-square md:aspect-auto bg-sand">
+        <img id="qv-img" src="" alt="" class="w-full h-full object-cover">
+      </div>
+      <div class="p-6 flex flex-col justify-between space-y-4">
+        <div>
+          <div class="flex items-start justify-between gap-2">
+            <span id="qv-badge" class="text-[11px] uppercase tracking-wider font-semibold text-terracotta"></span>
+            <button onclick="closeQuickView()" class="text-taupe hover:text-espresso text-lg font-bold leading-none cursor-pointer">&times;</button>
+          </div>
+          <h3 id="qv-title" class="font-serif text-2xl font-bold text-espresso mt-1"></h3>
+          <p id="qv-price" class="text-lg font-bold text-espresso mt-1"></p>
+          <p id="qv-desc" class="text-xs sm:text-sm text-taupe mt-2.5 leading-relaxed"></p>
+          <p class="text-xs text-taupe mt-2"><strong class="text-espresso">Bahan:</strong> <span id="qv-fabric"></span></p>
+
+          <div class="mt-4">
+            <p class="text-xs font-semibold text-espresso mb-1.5">Pilih Warna:</p>
+            <div id="qv-colors" class="flex flex-wrap gap-1.5"></div>
+          </div>
+
+          <div class="mt-3">
+            <p class="text-xs font-semibold text-espresso mb-1.5">Pilih Ukuran:</p>
+            <div id="qv-sizes" class="flex flex-wrap gap-1.5"></div>
+          </div>
+        </div>
+
+        <div class="space-y-2 pt-2">
+          <button id="qv-add-btn" class="w-full py-3 rounded-full bg-espresso text-cream text-xs sm:text-sm font-semibold hover:bg-terracotta transition cursor-pointer">
+            + Tambah ke Keranjang
+          </button>
+          <button id="qv-wa-btn" class="w-full py-2.5 rounded-full bg-emerald-600 text-white text-xs sm:text-sm font-semibold hover:bg-emerald-700 transition cursor-pointer">
+            Pesan Langsung via WhatsApp
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-over Cart Drawer -->
+  <div id="cart-backdrop" onclick="closeCart()" class="fixed inset-0 z-50 hidden bg-espresso/50 backdrop-blur-xs"></div>
+  <aside id="cart-drawer" class="fixed top-0 right-0 z-50 h-full w-full max-w-md bg-cream border-l border-espresso/15 shadow-2xl translate-x-full transition-transform duration-300 flex flex-col">
+    <!-- Drawer Header -->
+    <div class="p-5 border-b border-espresso/10 flex items-center justify-between">
+      <div>
+        <h3 class="font-serif text-2xl font-bold text-espresso">Keranjang Belanja</h3>
+        <p class="text-xs text-taupe">Pemilik: Nazwa Aulia • WA 0822-4958-3860</p>
+      </div>
+      <button onclick="closeCart()" aria-label="Tutup Keranjang" class="w-9 h-9 rounded-full bg-sand hover:bg-espresso/10 flex items-center justify-center text-espresso font-bold cursor-pointer">
+        &times;
+      </button>
+    </div>
+
+    <!-- Free Shipping Progress -->
+    <div class="px-5 py-3 bg-sand/70 border-b border-espresso/10">
+      <p id="shipping-text" class="text-xs font-medium text-espresso mb-1.5"></p>
+      <div class="w-full h-2 rounded-full bg-espresso/10 overflow-hidden">
+        <div id="shipping-bar" class="h-full bg-terracotta transition-all duration-300" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <!-- Cart Items -->
+    <div id="cart-items" class="flex-1 overflow-y-auto p-5 space-y-3.5"></div>
+
+    <!-- Drawer Footer -->
+    <div class="p-5 border-t border-espresso/10 bg-sand/50 space-y-3">
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+        <div>
+          <label for="buyer-name" class="block text-[11px] font-semibold text-espresso mb-1">Nama Pemesan *</label>
+          <input id="buyer-name" type="text" placeholder="Contoh: Rina"
+            class="w-full px-3 py-2 rounded-xl bg-white border border-espresso/15 text-xs text-espresso focus:outline-none focus:border-espresso">
+        </div>
+        <div>
+          <label for="buyer-note" class="block text-[11px] font-semibold text-espresso mb-1">Catatan / Alamat</label>
+          <input id="buyer-note" type="text" placeholder="Opsional (ukuran/alamat)"
+            class="w-full px-3 py-2 rounded-xl bg-white border border-espresso/15 text-xs text-espresso focus:outline-none focus:border-espresso">
+        </div>
+      </div>
+
+      <p id="cart-error" class="hidden text-xs font-medium text-red-600"></p>
+
+      <div class="flex items-center justify-between pt-1">
+        <span class="text-sm font-medium text-taupe">Total Estimasi</span>
+        <span id="cart-total" class="font-serif text-2xl font-bold text-espresso">Rp0</span>
+      </div>
+
+      <button id="checkout-wa-btn" onclick="checkoutWhatsApp()"
+        class="w-full py-3.5 rounded-full bg-emerald-600 text-white text-sm font-semibold hover:bg-emerald-700 transition cursor-pointer flex items-center justify-center gap-2">
+        <span>Checkout ke WhatsApp (0822-4958-3860)</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-20 right-5 z-50 hidden px-4 py-3 rounded-2xl bg-espresso text-cream text-xs sm:text-sm font-medium shadow-xl">
+    Ditambahkan ke keranjang
+  </div>
+
+  <script>
+    const OWNER_NAME = "Nazwa Aulia";
+    const WA_DISPLAY = "0822-4958-3860";
+    const WA_NUMBER = "6282249583860";
+    const FREE_SHIPPING_THRESHOLD = 350000;
+
+    const PRODUCTS = [
+      // 12 CELANA
+      {
+        id: "CLN-01",
+        name: "Celana Highwaist Loose Tailored",
+        category: "Celana",
+        style: "Formal & Kerja",
+        price: 159000,
+        badge: "Best Seller",
+        fabric: "Semi-Wool Premium",
+        desc: "Potongan pinggang tinggi dengan lipit depan rapi yang memberi ilusi kaki lebih jenjang untuk kerja maupun acara formal.",
+        img: "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=800&q=80",
+        colors: ["Hitam", "Cream", "Coklat Tua"],
+        sizes: ["S", "M", "L", "XL"]
+      },
+      {
+        id: "CLN-02",
+        name: "Celana Kulot Linen Breathable",
+        category: "Celana",
+        style: "Kasual & Santai",
+        price: 139000,
+        badge: "Adem",
+        fabric: "Linen Rami Blend",
+        desc: "Kulot lebar yang ringan dan sejuk di kulit, dilengkapi karet pinggang belakang yang fleksibel.",
+        img: "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=80",
+        colors: ["Putih Tulang", "Sage", "Khaki"],
+        sizes: ["S", "M", "L", "XL"]
+      },
+      {
+        id: "CLN-03",
+        name: "Celana Palazzo Flowy Pleats",
+        category: "Celana",
+        style: "Feminim & Pesta",
+        price: 169000,
+        badge: "New",
+        fabric: "Ceruti Babydoll Furing",
+        desc: "Jatuh kain lembut dan mengalir dengan furing nyaman sehingga tidak menerawang saat melangkah.",
+        img: "https://images.unsplash.com/photo-1551854838-9c01c8128a1c?auto=format&fit=crop&w=800&q=80",
+        colors: ["Champagne", "Mocca", "Hitam"],
+        sizes: ["S", "M", "L", "XL"]
+      },
+      {
+        id: "CLN-04",
+        name: "Celana Straight Denim Vintage",
+        category: "Celana",
+        style: "Kasual & Santai",
+        price: 179000,
+        badge: "Favorit",
+        fabric: "Denim Non-Stretch 12oz",
+        desc: "Potongan lurus klasik yang timeless, mudah dipadukan dengan kaus, kemeja, maupun outer.",
+        img: "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80",
+        colors: ["Medium Wash", "Dark Indigo", "Snow Blue"],
+        sizes: ["S", "M", "L", "XL"]
+      },
+      {
+        id: "CLN-05",
+        name: "Celana Ankle Pants Kantor",
+        category: "Celana",
+        style: "Formal & Kerja",
+        price: 149000,
+        badge: "Rapi",
+        fabric: "Katun Stretch Twill",
+        desc: "Panjang semata kaki dengan siluet clean cut yang tampil profesional untuk aktivitas harian.",
+        img: "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=800&q=80",
+        colors: ["Navy", "Abu Tua", "Hitam"],
+        sizes: ["S", "M", "L", "XL"]
+      },
+      {
+        id: "CLN-06",
+        name: "Celana Cargo Utility Modis",
+        category: "Celana",
+        style: "Kasual & Santai",
+        price: 165000,
+        badge: "Trendy",
+        fabric: "Katun Ripstop Soft",
+        desc: "Dilengkapi saku samping fungsional dan adjuster di bagian bawah untuk tampilan streetwear yang tetap rapi.",
+        img: "https://images.unsplash.com/photo-1517438476312-10d79c077509?auto=format&fit=crop&w=800&q=80",
+        colors: ["Olive", "Hitam", "Beige"],
+        sizes: ["S", "M", "L", "XL"]
+      },
+      {
+        id: "CLN-07",
+        name: "Celana Wide Leg Scuba Premium",
+        category: "Celana",
+        style: "Formal & Kerja",
+        price: 155000,
+        badge: "Anti Kusut",
+        fabric: "Scuba Premium Tebal",
+        desc: "Tidak mudah kusut meski duduk seharian, memberikan struktur potongan lebar yang elegan.",
+        img: "https://images.unsplash.com/photo-1584370848010-d7fe6bc767ec?auto=format&fit=crop&w=800&q=80",
+        colors: ["Broken White", "Hitam", "Espresso"],
+        sizes: ["S", "M", "L", "XL"]
+      },
+      {
+        id: "CLN-08",
+        name: "Celana Jogger Knit Lounge",
+        category: "Celana",
+        style: "Kasual & Santai",
+        price: 129000,
+        badge: "Nyaman",
+        fabric: "Knit Rib Lembut",
+        desc: "Pilihan tepat untuk santai di rumah, perjalanan jauh, atau jalan sore dengan rasa super lembut.",
+        img: "https://images.unsplash.com/photo-1552902865-b72c031ac5ea?auto=format&fit=crop&w=800&q=80",
+        colors: ["Oatmeal", "Charcoal", "Dusty Rose"],
+        sizes: ["S", "M", "L", "XL"]
+      },
+      {
+        id: "CLN-09",
+        name: "Celana Pegged Pants Kancing Depan",
+        category: "Celana",
+        style: "Formal & Kerja",
+        price: 159000,
+        badge: "Best Seller",
+        fabric: "Polyester Twill Halus",
+        desc: "Detail kancing depan dan lipatan rapi yang memberi sentuhan modern pada gaya semi-formal.",
+        img: "https://images.unsplash.com/photo-1509551388413-e18d0ac5d495?auto=format&fit=crop&w=800&q=80",
+        colors: ["Coklat Susu", "Hitam", "Stone"],
+        sizes: ["S", "M", "L", "XL"]
+      },
+      {
+        id: "CLN-10",
+        name: "Celana Culotte Stripe Minimalis",
+        category: "Celana",
+        style: "Feminim & Pesta",
+        price: 145000,
+        badge: "Slimming",
+        fabric: "Katun Salur Halus",
+        desc: "Motif garis vertikal halus yang membantu memberi kesan lebih ramping dan tinggi.",
+        img: "https://images.unsplash.com/photo-1475180098004-ca77a66827be?auto=format&fit=crop&w=800&q=80",
+        colors: ["Putih-Hitam", "Cream-Coklat"],
+        sizes: ["S", "M", "L", "XL"]
+      },
+      {
+        id: "CLN-11",
+        name: "Celana Baggy Jeans Wash",
+        category: "Celana",
+        style: "Kasual & Santai",
+        price: 185000,
+        badge: "New",
+        fabric: "Denim Washed Lembut",
+        desc: "Potongan longgar modern yang tetap nyaman di pinggang dan mudah dikombinasikan dengan sepatu apa pun.",
+        img: "https://images.unsplash.com/photo-1582552938357-32b906df40cb?auto=format&fit=crop&w=800&q=80",
+        colors: ["Light Blue", "Vintage Grey"],
+        sizes: ["S", "M", "L", "XL"]
+      },
+      {
+        id: "CLN-12",
+        name: "Celana Satin Silk Trousers",
+        category: "Celana",
+        style: "Feminim & Pesta",
+        price: 175000,
+        badge: "Elegan",
+        fabric: "Satin Silk Matte",
+        desc: "Kilau lembut satin matte memberikan kesan mewah untuk kondangan, dinner, atau acara malam.",
+        img: "https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=800&q=80",
+        colors: ["Pearl", "Rosewood", "Hitam"],
+        sizes: ["S", "M", "L", "XL"]
+      },
+
+      // 12 ROK
+      {
+        id: "ROK-01",
+        name: "Rok Plisket Midi Premium",
+        category: "Rok",
+        style: "Feminim & Pesta",
+        price: 129000,
+        badge: "Best Seller",
+        fabric: "Plisket Jersey Premium",
+        desc: "Lipatan plisket rapi yang tidak mudah hilang dan jatuh anggun mengikuti gerak langkah.",
+        img: "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=800&q=80",
+        colors: ["Milo", "Hitam", "Sage"],
+        sizes: ["S", "M", "L", "XL"]
+      },
+      {
+        id: "ROK-02",
+        name: "Rok Satin Silk Bias Cut",
+        category: "Rok",
+        style: "Feminim & Pesta",
+        price: 159000,
+        badge: "Favorit",
+        fabric: "Satin Silk Glossy Soft",
+        desc: "Potongan bias memberi efek jatuh yang sangat elegan dan menawan untuk berbagai momen spesial.",
+        img: "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80",
+        colors: ["Champagne", "Burgundy", "Silver Mist"],
+        sizes: ["S", "M", "L", "XL"]
+      },
+      {
+        id: "ROK-03",
+        name: "Rok A-Line Katun Twill",
+        category: "Rok",
+        style: "Formal & Kerja",
+        price: 139000,
+        badge: "Rapi",
+        fabric: "Katun Twill Grade A",
+        desc: "Siluet A-line yang sopan dan nyaman dipakai kuliah, kerja, maupun kegiatan harian.",
+        img: "https://images.unsplash.com/photo-1551163943-3f6a855d1153?auto=format&fit=crop&w=800&q=80",
+        colors: ["Khaki", "Hitam", "Coklat Bata"],
+        sizes: ["S", "M", "L", "XL"]
+      },
+      {
+        id: "ROK-04",
+        name: "Rok Denim Maxi Belah Depan",
+        category: "Rok",
+        style: "Kasual & Santai",
+        price: 179000,
+        badge: "Trendy",
+        fabric: "Denim Premium Soft",
+        desc: "Rok panjang berbahan denim lembut dengan belahan depan yang memudahkan langkah.",
+        img: "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format&fit=crop&w=800&q=80",
+        colors: ["Medium Denim", "Dark Wash"],
+        sizes: ["S", "M", "L", "XL"]
+      },
+      {
+        id: "ROK-05",
+        name: "Rok Lilit Silk Motif Abstrak",
+        category: "Rok",
+        style: "Feminim & Pesta",
+        price: 149000,
+        badge: "Kondangan",
+        fabric: "Silk Motif Halus",
+        desc: "Mudah diatur panjang dan bentuk lilitannya, cocok dipadukan dengan kebaya modern atau blouse.",
+        img: "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=800&q=80",
+        colors: ["Emas & Coklat", "Olive & Cream"],
+        sizes: ["S", "M", "L", "XL"]
+      },
+      {
+        id: "ROK-06",
+        name: "Rok Cargo Midi Saku Samping",
+        category: "Rok",
+        style: "Kasual & Santai",
+        price: 155000,
+        badge: "New",
+        fabric: "Katun Poplin Tebal",
+        desc: "Perpaduan gaya kasual utilitarian dengan potongan midi yang tetap manis dipakai sehari-hari.",
+        img: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80",
+        colors: ["Cream", "Hitam", "Army"],
+        sizes: ["S", "M", "L", "XL"]
+      },
+      {
+        id: "ROK-07",
+        name: "Rok Span Knit Ribbed",
+        category: "Rok",
+        style: "Formal & Kerja",
+        price: 125000,
+        badge: "Stretch",
+        fabric: "Knit Ribbed Tebal",
+        desc: "Rajutan rapat dan elastis yang mengikuti lekuk tubuh dengan nyaman tanpa terasa ketat.",
+        img: "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=800&q=80",
+        colors: ["Coklat Tua", "Hitam", "Abu Muda"],
+        sizes: ["S", "M", "L", "XL"]
+      },
+      {
+        id: "ROK-08",
+        name: "Rok Linen Tiered Ruffle",
+        category: "Rok",
+        style: "Kasual & Santai",
+        price: 165000,
+        badge: "Adem",
+        fabric: "Linen Rayon Jatuh",
+        desc: "Aksen tumpuk lembut dengan bahan linen rayon yang ringan untuk liburan atau santai akhir pekan.",
+        img: "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=800&q=80",
+        colors: ["Broken White", "Terracotta"],
+        sizes: ["S", "M", "L", "XL"]
+      },
+      {
+        id: "ROK-09",
+        name: "Rok Pleated Maxi Kancing",
+        category: "Rok",
+        style: "Formal & Kerja",
+        price: 145000,
+        badge: "Best Seller",
+        fabric: "Wollycrepe / Twill Soft",
+        desc: "Panjang mata kaki dengan aksen kancing depan dekoratif yang rapi untuk ke kantor maupun kampus.",
+        img: "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80",
+        colors: ["Navy", "Mocca", "Hitam"],
+        sizes: ["S", "M", "L", "XL"]
+      },
+      {
+        id: "ROK-10",
+        name: "Rok Tulle Layer Soft",
+        category: "Rok",
+        style: "Feminim & Pesta",
+        price: 169000,
+        badge: "Elegan",
+        fabric: "Tulle Halus + Furing",
+        desc: "Lapisan tulle lembut dengan furing yang nyaman, memberi kesan anggun untuk acara spesial.",
+        img: "https://images.unsplash.com/photo-1518622358385-8ea7d0794bf6?auto=format&fit=crop&w=800&q=80",
+        colors: ["Blush Pink", "Latte", "Hitam"],
+        sizes: ["S", "M", "L", "XL"]
+      },
+      {
+        id: "ROK-11",
+        name: "Rok Corduroy Midi Vintage",
+        category: "Rok",
+        style: "Kasual & Santai",
+        price: 159000,
+        badge: "Karakter",
+        fabric: "Corduroy Halus",
+        desc: "Tekstur garis corduroy yang unik dan berkarakter untuk tampilan kasual yang berbeda.",
+        img: "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80",
+        colors: ["Caramel", "Coklat Espresso"],
+        sizes: ["S", "M", "L", "XL"]
+      },
+      {
+        id: "ROK-12",
+        name: "Rok Wrap Asimetris Satin",
+        category: "Rok",
+        style: "Feminim & Pesta",
+        price: 175000,
+        badge: "New",
+        fabric: "Satin Crepe Premium",
+        desc: "Potongan asimetris modern dengan tali pengikat yang memberi aksen manis di pinggang.",
+        img: "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=80",
+        colors: ["Emerald", "Champagne", "Hitam"],
+        sizes: ["S", "M", "L", "XL"]
+      }
+    ];
+
+    let activeCategory = "all";
+    let activeStyle = "all";
+    let cart = JSON.parse(localStorage.getItem("nazwa_aulia_cart") || "[]");
+    const selectedOptions = {};
+
+    PRODUCTS.forEach(p => {
+      selectedOptions[p.id] = {
+        color: p.colors[0],
+        size: p.sizes.includes("M") ? "M" : p.sizes[0]
+      };
+    });
+
+    function formatRupiah(num) {
+      return "Rp" + Number(num).toLocaleString("id-ID");
+    }
+
+    function buildWaLink(text) {
+      return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`;
+    }
+
+    function initWaLinks() {
+      const defaultMsg = `Halo ${OWNER_NAME}, saya ingin bertanya mengenai koleksi celana & rok di toko Anda.`;
+      const url = buildWaLink(defaultMsg);
+      ["nav-wa-link", "owner-wa-btn", "floating-wa-btn"].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.href = url;
+      });
+      document.getElementById("year").textContent = new Date().getFullYear();
+    }
+
+    function setCategory(cat) {
+      activeCategory = cat;
+      document.querySelectorAll(".cat-btn").forEach(btn => {
+        const isActive = btn.dataset.cat === cat;
+        btn.className = isActive
+          ? "cat-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-espresso text-cream transition cursor-pointer"
+          : "cat-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white border border-espresso/15 text-espresso hover:border-espresso transition cursor-pointer";
+      });
+      renderProducts();
+    }
+
+    function setStyle(style) {
+      activeStyle = style;
+      document.querySelectorAll(".style-btn").forEach(btn => {
+        const isActive = btn.dataset.style === style;
+        btn.className = isActive
+          ? "style-btn px-3.5 py-1.5 rounded-full text-xs font-medium bg-sand text-espresso border border-espresso/20 transition cursor-pointer whitespace-nowrap"
+          : "style-btn px-3.5 py-1.5 rounded-full text-xs font-medium bg-white text-taupe border border-espresso/10 hover:text-espresso transition cursor-pointer whitespace-nowrap";
+      });
+      renderProducts();
+    }
+
+    function resetFilters() {
+      document.getElementById("search-input").value = "";
+      document.getElementById("sort-select").value = "featured";
+      setStyle("all");
+      setCategory("all");
+    }
+
+    function pickOption(productId, type, value) {
+      selectedOptions[productId][type] = value;
+      renderProducts();
+    }
+
+    function getFilteredProducts() {
+      const q = document.getElementById("search-input").value.trim().toLowerCase();
+      const sort = document.getElementById("sort-select").value;
+
+      let list = PRODUCTS.filter(p => {
+        const matchCat = activeCategory === "all" || p.category === activeCategory;
+        const matchStyle = activeStyle === "all" || p.style === activeStyle;
+        const matchQuery = !q ||
+          p.name.toLowerCase().includes(q) ||
+          p.category.toLowerCase().includes(q) ||
+          p.fabric.toLowerCase().includes(q) ||
+          p.style.toLowerCase().includes(q) ||
+          p.colors.some(c => c.toLowerCase().includes(q));
+        return matchCat && matchStyle && matchQuery;
+      });
+
+      if (sort === "price-asc") list.sort((a, b) => a.price - b.price);
+      else if (sort === "price-desc") list.sort((a, b) => b.price - a.price);
+      else if (sort === "name-asc") list.sort((a, b) => a.name.localeCompare(b.name, "id"));
+
+      return list;
+    }
+
+    function renderProducts() {
+      const list = getFilteredProducts();
+      const grid = document.getElementById("product-grid");
+      const empty = document.getElementById("empty-state");
+      const summary = document.getElementById("result-summary");
+
+      document.getElementById("count-all").textContent = PRODUCTS.length;
+      document.getElementById("count-Celana").textContent = PRODUCTS.filter(p => p.category === "Celana").length;
+      document.getElementById("count-Rok").textContent = PRODUCTS.filter(p => p.category === "Rok").length;
+
+      summary.textContent = `Menampilkan ${list.length} dari ${PRODUCTS.length} produk`;
+
+      if (list.length === 0) {
+        grid.innerHTML = "";
+        empty.classList.remove("hidden");
+        return;
+      }
+      empty.classList.add("hidden");
+
+      grid.innerHTML = list.map(p => {
+        const opt = selectedOptions[p.id];
+        return `
+          <article class="group bg-white rounded-2xl border border-espresso/10 overflow-hidden flex flex-col justify-between hover:border-espresso/30 hover:shadow-md transition animate-fade-up">
+            <div>
+              <div class="relative aspect-[4/5] bg-sand overflow-hidden">
+                <img src="${p.img}" alt="${p.name}" loading="lazy"
+                  onclick="openQuickView('${p.id}')"
+                  class="w-full h-full object-cover group-hover:scale-105 transition duration-500 cursor-pointer">
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-cream/95 text-espresso text-[11px] font-semibold border border-espresso/10">
+                  ${p.category} • ${p.badge}
+                </span>
+                <button onclick="openQuickView('${p.id}')"
+                  class="absolute bottom-3 right-3 px-3 py-1.5 rounded-full bg-espresso/90 text-cream text-[11px] font-medium opacity-95 hover:bg-terracotta transition cursor-pointer">
+                  Detail
+                </button>
+              </div>
+
+              <div class="p-4 space-y-2.5">
+                <div class="flex items-start justify-between gap-2">
+                  <h3 onclick="openQuickView('${p.id}')" class="font-serif text-lg font-bold text-espresso leading-snug hover:text-terracotta transition cursor-pointer">
+                    ${p.name}
+                  </h3>
+                </div>
+                <p class="text-[11px] text-taupe">${p.fabric} • ${p.style}</p>
+                <p class="text-base font-bold text-espresso">${formatRupiah(p.price)}</p>
+
+                <!-- Color Selector -->
+                <div>
+                  <span class="text-[11px] text-taupe">Warna: <strong class="text-espresso">${opt.color}</strong></span>
+                  <div class="flex flex-wrap gap-1.5 mt-1">
+                    ${p.colors.map(c => `
+                      <button type="button" onclick="pickOption('${p.id}', 'color', '${c}')"
+                        class="px-2 py-0.5 rounded-md text-[11px] border transition cursor-pointer ${
+                          opt.color === c
+                            ? "bg-espresso text-cream border-espresso font-semibold"
+                            : "bg-cream text-espresso/80 border-espresso/15 hover:border-espresso"
+                        }">${c}</button>
+                    `).join("")}
+                  </div>
+                </div>
+
+                <!-- Size Selector -->
+                <div>
+                  <span class="text-[11px] text-taupe">Ukuran:</span>
+                  <div class="flex gap-1.5 mt-1">
+                    ${p.sizes.map(s => `
+                      <button type="button" onclick="pickOption('${p.id}', 'size', '${s}')"
+                        class="w-8 h-7 rounded-md text-[11px] font-semibold border transition cursor-pointer ${
+                          opt.size === s
+                            ? "bg-terracotta text-white border-terracotta"
+                            : "bg-cream text-espresso border-espresso/15 hover:border-espresso"
+                        }">${s}</button>
+                    `).join("")}
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="px-4 pb-4 pt-1 flex gap-2">
+              <button type="button" onclick="addToCart('${p.id}')"
+                class="flex-1 py-2.5 px-3 rounded-full bg-espresso text-cream text-xs font-semibold hover:bg-terracotta transition cursor-pointer">
+                + Keranjang
+              </button>
+              <a href="${buildWaLink(`Halo ${OWNER_NAME}, saya mau pesan:
+- Produk: ${p.name} (${p.id})
+- Warna: ${opt.color}
+- Ukuran: ${opt.size}
+- Harga: ${formatRupiah(p.price)}`)}"
+                target="_blank" rel="noopener noreferrer"
+                class="py-2.5 px-3 rounded-full bg-emerald-600 text-white text-xs font-semibold hover:bg-emerald-700 transition">
+                WA
+              </a>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function openQuickView(productId) {
+      const p = PRODUCTS.find(item => item.id === productId);
+      if (!p) return;
+      const opt = selectedOptions[p.id];
+
+      document.getElementById("qv-img").src = p.img;
+      document.getElementById("qv-img").alt = p.name;
+      document.getElementById("qv-badge").textContent = `${p.category} • ${p.style} • ${p.badge}`;
+      document.getElementById("qv-title").textContent = p.name;
+      document.getElementById("qv-price").textContent = formatRupiah(p.price);
+      document.getElementById("qv-desc").textContent = p.desc;
+      document.getElementById("qv-fabric").textContent = p.fabric;
+
+      document.getElementById("qv-colors").innerHTML = p.colors.map(c => `
+        <button type="button" onclick="pickOption('${p.id}', 'color', '${c}'); openQuickView('${p.id}');"
+          class="px-2.5 py-1 rounded-full text-xs border cursor-pointer ${
+            opt.color === c ? "bg-espresso text-cream border-espresso font-semibold" : "bg-white text-espresso border-espresso/15"
+          }">${c}</button>
+      `).join("");
+
+      document.getElementById("qv-sizes").innerHTML = p.sizes.map(s => `
+        <button type="button" onclick="pickOption('${p.id}', 'size', '${s}'); openQuickView('${p.id}');"
+          class="px-3 py-1 rounded-full text-xs font-semibold border cursor-pointer ${
+            opt.size === s ? "bg-terracotta text-white border-terracotta" : "bg-white text-espresso border-espresso/15"
+          }">${s}</button>
+      `).join("");
+
+      document.getElementById("qv-add-btn").onclick = () => {
+        addToCart(p.id);
+        closeQuickView();
+      };
+
+      document.getElementById("qv-wa-btn").onclick = () => {
+        const msg = `Halo ${OWNER_NAME}, saya mau pesan langsung:
+- Produk: ${p.name} (${p.id})
+- Warna: ${opt.color}
+- Ukuran: ${opt.size}
+- Harga: ${formatRupiah(p.price)}`;
+        window.open(buildWaLink(msg), "_blank", "noopener,noreferrer");
+      };
+
+      const modal = document.getElementById("quickview-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeQuickView() {
+      const modal = document.getElementById("quickview-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      toast.textContent = msg;
+      toast.classList.remove("hidden");
+      clearTimeout(window.toastTimer);
+      window.toastTimer = setTimeout(() => toast.classList.add("hidden"), 2200);
+    }
+
+    function saveCart() {
+      localStorage.setItem("nazwa_aulia_cart", JSON.stringify(cart));
+      updateCartUI();
+    }
+
+    function addToCart(productId) {
+      const p = PRODUCTS.find(item => item.id === productId);
+      if (!p) return;
+      const opt = selectedOptions[p.id];
+      const key = `${p.id}__${opt.color}__${opt.size}`;
+
+      const existing = cart.find(item => item.key === key);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({
+          key,
+          id: p.id,
+          name: p.name,
+          category: p.category,
+          price: p.price,
+          img: p.img,
+          color: opt.color,
+          size: opt.size,
+          qty: 1
+        });
+      }
+      saveCart();
+      showToast(`"${p.name}" (${opt.color}, ${opt.size}) masuk keranjang`);
+    }
+
+    function changeQty(key, delta) {
+      const item = cart.find(i => i.key === key);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) {
+        cart = cart.filter(i => i.key !== key);
+      }
+      saveCart();
+    }
+
+    function removeItem(key) {
+      cart = cart.filter(i => i.key !== key);
+      saveCart();
+    }
+
+    function updateCartUI() {
+      const totalQty = cart.reduce((acc, i) => acc + i.qty, 0);
+      const totalPrice = cart.reduce((acc, i) => acc + i.price * i.qty, 0);
+
+      document.getElementById("cart-count").textContent = totalQty;
+      document.getElementById("cart-total").textContent = formatRupiah(totalPrice);
+
+      const pct = Math.min(100, Math.round((totalPrice / FREE_SHIPPING_THRESHOLD) * 100));
+      document.getElementById("shipping-bar").style.width = pct + "%";
+      document.getElementById("shipping-text").textContent = totalPrice >= FREE_SHIPPING_THRESHOLD
+        ? "Selamat! Pesanan Anda memenuhi syarat promo Gratis Ongkir."
+        : `Tambah ${formatRupiah(FREE_SHIPPING_THRESHOLD - totalPrice)} lagi untuk mencapai Gratis Ongkir Rp350.000.`;
+
+      const container = document.getElementById("cart-items");
+      if (cart.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-14 space-y-2">
+            <p class="font-serif text-xl font-bold text-espresso">Keranjang masih kosong</p>
+            <p class="text-xs text-taupe">Pilih celana atau rok favoritmu di katalog.</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = cart.map(item => `
+        <div class="flex gap-3 p-3 rounded-2xl bg-white border border-espresso/10">
+          <img src="${item.img}" alt="${item.name}" class="w-16 h-20 rounded-xl object-cover bg-sand shrink-0">
+          <div class="flex-1 min-w-0">
+            <div class="flex items-start justify-between gap-2">
+              <h4 class="font-serif text-base font-bold text-espresso truncate">${item.name}</h4>
+              <button onclick="removeItem('${item.key}')" class="text-xs text-taupe hover:text-red-600 cursor-pointer">Hapus</button>
+            </div>
+            <p class="text-[11px] text-taupe">${item.category} • Warna: ${item.color} • Size: ${item.size}</p>
+            <div class="flex items-center justify-between mt-2">
+              <span class="text-xs font-bold text-espresso">${formatRupiah(item.price * item.qty)}</span>
+              <div class="inline-flex items-center border border-espresso/15 rounded-full overflow-hidden">
+                <button onclick="changeQty('${item.key}', -1)" class="px-2.5 py-0.5 text-xs font-bold hover:bg-sand cursor-pointer">-</button>
+                <span class="px-2 text-xs font-semibold">${item.qty}</span>
+                <button onclick="changeQty('${item.key}', 1)" class="px-2.5 py-0.5 text-xs font-bold hover:bg-sand cursor-pointer">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function openCart() {
+      document.getElementById("cart-backdrop").classList.remove("hidden");
+      document.getElementById("cart-drawer").classList.remove("translate-x-full");
+    }
+
+    function closeCart() {
+      document.getElementById("cart-backdrop").classList.add("hidden");
+      document.getElementById("cart-drawer").classList.add("translate-x-full");
+    }
+
+    function checkoutWhatsApp() {
+      const errorEl = document.getElementById("cart-error");
+      errorEl.classList.add("hidden");
+
+      if (cart.length === 0) {
+        errorEl.textContent = "Keranjang belanja masih kosong. Silakan pilih produk terlebih dahulu.";
+        errorEl.classList.remove("hidden");
+        return;
+      }
+
+      const buyerName = document.getElementById("buyer-name").value.trim();
+      const buyerNote = document.getElementById("buyer-note").value.trim();
+
+      if (!buyerName) {
+        errorEl.textContent = "Mohon isi nama pemesan terlebih dahulu sebelum checkout ke WhatsApp.";
+        errorEl.classList.remove("hidden");
+        document.getElementById("buyer-name").focus();
+        return;
+      }
+
+      const lines = cart.map((item, idx) =>
+        `${idx + 1}. ${item.name} (${item.color}, Size ${item.size}) x${item.qty} = ${formatRupiah(item.price * item.qty)}`
+      );
+      const totalPrice = cart.reduce((acc, i) => acc + i.price * i.qty, 0);
+
+      let message = `Halo ${OWNER_NAME}, saya ingin memesan produk:
+`;
+      message += `Nama Pemesan: ${buyerName}
+
+`;
+      message += `Daftar Pesanan:
+${lines.join("
+")}
+
+`;
+      message += `Total Estimasi: ${formatRupiah(totalPrice)}`;
+      if (buyerNote) {
+        message += `
+Catatan/Alamat: ${buyerNote}`;
+      }
+
+      window.open(buildWaLink(message), "_blank", "noopener,noreferrer");
+    }
+
+    initWaLinks();
+    renderProducts();
+    updateCartUI();
+  </script>
+</body>
+</html>
